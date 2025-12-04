@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fintech UpFin</title>
+
+    <!-- Chamada da CSS do BS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <!-- Chamada CDN Font Awesone -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Link para CSS UpFin -->
+    <link rel="stylesheet" href="./css/styles.css">
+
+</head>
+  <body>
+
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+          <div class="container-fluid">
+            <a class="navbar-brand fs-2 text-success" href="#">UpFin</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#">Consultor Financ.</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Invest.</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="#">Gastos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Receb.</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Cursos
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Favoritos</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">Em andamento</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">Não iniciado</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Perfil</a>
+                  <li class="nav-item">
+                  <a class="nav-link" href="#">Contato</a>
+                </li>
+                </li>
+              </ul>
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Pesquisa" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Pesquisar</button>
+              </form>
+            </div>
+          </div>
+        </nav>
+    </div>
+    
+    <div class="container-fluid">
+      <h2 class="upfin-color upfin-font mt-3 text-center">Gastos</h2>
+    </div>
+
+    <!-- Início Cards -->
+    <div class="container my-3 text-center">
+      <div class="row justify-content-center">
+
+        <!-- Inicio 1o card  -->
+        <div class="col-md-5 col-lg-3 my-3">
+          <div class="card border border-success shadow rounded-4">
+            <div class="card-body">
+              <p class="card-text">Total Gastos</p>
+              <h3 class="card-text fs-4">R$ 6.090,00</h3>
+              <p class="card-text">+8% em relação ao mês anterior</p>
+            </div>
+          </div>
+        </div>
+        <!-- Fim 1o card  -->
+
+        <!-- Inicio 2o card  -->
+        <div class="col-md-6 col-lg-3 my-3">
+          <div class="card border border-success shadow rounded-4">
+            <div class="card-body">
+              <p class="card-text">Quantidade de Gastos</p>
+              <h3 class="card-text">12</h3>
+              <p class="card-text">Lançamentos neste mês</p>
+            </div>
+          </div>
+        </div>
+        <!-- Fim 2o card  -->
+
+        <!-- Inicio 3o card  -->
+        <div class="col-md-6 col-lg-3 my-3">
+          <div class="card border border-success shadow rounded-4">
+            <div class="card-body">
+              <p class="card-text">Maior Gasto</p>
+              <h3 class="card-text">R$ 2.500,00</h3>
+              <p class="card-text">Aluguel</p>
+            </div>
+          </div>
+        </div>
+        <!-- Fim 3o card  -->
+      </div>
+    </div>
+    <!-- Fim cards -->
+      
+    <div class="container text-end">
+      <buttom class="btn btn-outline-success">Filtros</buttom>
+      <buttom class="btn btn-outline-success">Adicionar</buttom>
+    </div>
+
+    <!-- Início tabela -->
+    <div class="container text-center my-3 ">
+
+      <table class="table table-striped table-hover ">
+          <thead class="table-success ">
+            <tr>
+              <th>Data</th>
+              <th>Descrição</th>
+              <th>Valor R$</th>
+              <th></th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>01/10/25</td>
+              <td>Cinema</td>
+              <td>80,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>03/10/25</td>
+              <td>Combustível</td>
+              <td>180,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>05/10/25</td>
+              <td>Conta energia</td>
+              <td>120,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>05/10/25</td>
+              <td>Supermercado</td>
+              <td>750,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>06/10/25</td>
+              <td>Financiamento carro</td>
+              <td>1.200,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>10/10/25</td>
+              <td>Aluguel</td>
+              <td>2.500,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>15/10/25</td>
+              <td>Faculdade</td>
+              <td>500,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>15/10/25</td>
+              <td>Lanche</td>
+              <td>60,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>16/10/25</td>
+              <td>Plano de celular</td>
+              <td>80,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>20/10/25</td>
+              <td>Roupas</td>
+              <td>400,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>22/10/25</td>
+              <td>Academia</td>
+              <td>200,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td>22/10/25</td>
+              <td>Estacionamento</td>
+              <td>20,00</td>
+              <td><i class="fa-regular fa-pen-to-square iconEdit"></i></td>
+            </tr>
+
+            <tr>
+              <td class="fw-semibold">Total</td>
+              <td></td>
+              <td class="fw-semibold">6.090,00</td>
+              <td></td>
+            </tr>
+
+          </tbody>
+      </table>
+    </div>
+    <!-- Fim tabela -->
+    <div class="container text-end p-3 fst-italic fs-6"><footer>Todos os direitos reservados.</footer></div>
+
+    
+
+    <!-- Chamada do JS do BS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

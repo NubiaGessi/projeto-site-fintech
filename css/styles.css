@@ -1,0 +1,20 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+.upfin-color {
+    color: var(--bs-success);
+    background-color: var(--bs-white)
+}
+
+.iconEdit {
+    color: var(--bs-success);
+}
+
+.iconEdit:hover {
+    outline: auto
+}
+
+p {
+    color:gray
+}
